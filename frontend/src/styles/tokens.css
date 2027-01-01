@@ -1,0 +1,57 @@
+/* Sumber: docs/design.md §2. Komponen memakai utility Tailwind dari globals.css, bukan hex. */
+:root {
+  --background: #f7f8fa;
+  --surface: #ffffff;
+  --surface-muted: #f1f3f6;
+  --surface-strong: #17212c;
+  --text: #18212b;
+  --text-secondary: #485563;
+  --text-muted: #586675;
+  --border: #dde2e8;
+  --control-border: #8995a3;
+  --primary: #f7cd19;
+  --primary-hover: #e6ba07;
+  --primary-pressed: #d5aa00;
+  --on-primary: #17212c;
+  --link: #1d4ed8;
+  --focus: #1d4ed8;
+  --success-bg: #eaf7ef;
+  --success-text: #166534;
+  --warning-bg: #fff3cd;
+  --warning-text: #854d0e;
+  --danger-bg: #fdecec;
+  --danger-text: #b42318;
+  --info-bg: #eaf2ff;
+  --info-text: #1e40af;
+
+  /* Tipografi mobile; nilai desktop di bawah. Format: ukuran lalu line-height. */
+  --type-display: 30px;
+  --type-display-line: 38px;
+  --type-h1: 24px;
+  --type-h1-line: 32px;
+  --type-h2: 20px;
+  --type-h2-line: 28px;
+  --type-h3: 17px;
+  --type-h3-line: 24px;
+  --type-metric: 22px;
+  --type-metric-line: 30px;
+
+  --header-height: 64px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --type-display: 40px;
+    --type-display-line: 48px;
+    --type-h1: 28px;
+    --type-h1-line: 36px;
+    --type-h2: 22px;
+    --type-h2-line: 30px;
+    --type-h3: 18px;
+    --type-h3-line: 26px;
+    --type-metric: 24px;
+    --type-metric-line: 32px;
+
+    --header-height: 72px;
+  }
+}

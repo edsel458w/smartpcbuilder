@@ -1,0 +1,41 @@
+@import "@xyflow/react/dist/base.css";
+
+/* Tanpa layer agar mengalahkan gaya bawaan React Flow di layer xyflow. */
+.react-flow {
+  color-scheme: light;
+  --xy-edge-stroke: var(--text-muted);
+  --xy-edge-stroke-selected: var(--link);
+  --xy-background-color: var(--surface);
+}
+.react-flow__edge.edge-global {
+  --xy-edge-stroke: var(--control-border);
+  --xy-edge-stroke-width: 1.5;
+}
+.react-flow__edge.edge-causal .react-flow__edge-path {
+  stroke-dasharray: 5 4;
+}
+.react-flow__edge.edge-lit {
+  --xy-edge-stroke: var(--link);
+  --xy-edge-stroke-width: 2.5;
+}
+.react-flow__edge.edge-threat {
+  --xy-edge-stroke: var(--danger-text);
+  --xy-edge-stroke-width: 2.5;
+}
+.react-flow__node:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+.react-flow__attribution a {
+  color: var(--text-secondary);
+}
+/* Titik sambung hanya untuk diukur; graph tidak bisa diedit. */
+.react-flow__handle {
+  width: 0;
+  height: 0;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  visibility: hidden;
+}
